@@ -58,21 +58,7 @@ def ganti_vokal(kalimat, opsi):
     return hasil
 
 
-
 # Pengujian program
-
-print(reverse_per_kata("AKU CINTA KAMU"))
-
-print(urutkan_kalimat(
-    "HARI INI SEDANG BELAJAR PYTHON",
-    [5,1,4,3,2]
-))
-
-print(ganti_vokal("Aku Cinta Kamu",1))
-
-print(ganti_vokal("Aku Cinta Kamu",2))
-# Pengujian program
-
 print(reverse_per_kata("AKU CINTA KAMU"))
 
 print(urutkan_kalimat(
